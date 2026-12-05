@@ -18,3 +18,5 @@ Photos and videos go in `sd:/photos/`. The effects are Original, Mono, Sepia, an
 ## Screenshots
 
 I'll add a photo of it running on my DSi here.
+
+<img src="Still.jpg" alt="STILL CAM running on a DSi" width="400">
